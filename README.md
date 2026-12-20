@@ -142,4 +142,4 @@ data/dump.sql.gz  indexed database
 
 ## License
 
-MIT. See `LICENSE`.
+MIT + NO CLAUDE License (`MITNC-1.0`, SPDX: `LicenseRef-MITNC-1.0`). See `LICENSE`.
